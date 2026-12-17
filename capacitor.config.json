@@ -1,0 +1,13 @@
+{
+  "appId": "com.guiacaca.app",
+  "appName": "Guia de Caça",
+  "webDir": "www",
+  "server": {
+    "url": "https://imaginative-gumption-5caf85.netlify.app",
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#f3efe6"
+  }
+}
